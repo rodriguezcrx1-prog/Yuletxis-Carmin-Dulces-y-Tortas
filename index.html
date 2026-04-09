@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camacaro Bakery | Repostería Fina de yuletxis</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<body>
+    <div class="banner-top" id="promoBanner">
+    <div class="banner-content">
+        <span class="marquee">
+            📢 ¡DESPACHO GRATIS POR COMPRAS SOBRE $30.000 EN ANTOFAGASTA! — 🍩 PROMO DE HOY: LLEVA 6 DONAS Y PAGA 5 — 🎂 HAZ TU PEDIDO CON 48 HORAS DE ANTICIPACIÓN hermana sobrinos los quiero
+        </span>
+    </div>
+    <button class="close-banner" onclick="cerrarBanner()">×</button>
+</div>
+
+    <nav class="nav-delicada">
+        <div class="logo">Camacaro<span>Bakery</span></div>
+        <ul class="nav-links">
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li class="redes">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="hero-suave">
+        <div class="hero-info">
+            <h1>Dulzura Artesanal de yuletxis y familia</h1>
+            <p>Hecho a mano con los mejores ingredientes naturales</p>
+            <div class="linea-decorativa"></div>
+        </div>
+    </header>
+
+    <main id="productos" class="container">
+        <h2 class="titulo-seccion">Nuestra Selección</h2>
+        
+        <div class="productos-grid">
+            <div class="producto-card" data-nombre="Torta de Bodas Floral" data-precio="$35.000">
+                <img src="https://images.pexels.com/photos/1702373/pexels-photo-1702373.jpeg?auto=compress&w=500" alt="Torta Floral">
+                <div class="info">
+                    <h3>Torta de Bodas Floral</h3>
+                    <p>Bizcocho de vainilla, flores naturales y crema suiza.</p>
+                    <span class="precio">$35.000</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Selva Negra Premium" data-precio="$28.000">
+                <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&w=500" alt="Selva Negra">
+                <div class="info">
+                    <h3>Selva Negra Premium</h3>
+                    <p>Chocolate amargo, cerezas frescas y nata montada.</p>
+                    <span class="precio">$28.000</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Torta Zanahoria & Nuez" data-precio="$24.000">
+                <img src="https://images.pexels.com/photos/10311448/pexels-photo-10311448.jpeg?auto=compress&w=500" alt="Carrot Cake">
+                <div class="info">
+                    <h3>Zanahoria & Nuez</h3>
+                    <p>Esponjoso con nueces picadas y frosting de queso crema.</p>
+                    <span class="precio">$24.000</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Pastel de Cumpleaños Infantil" data-precio="$25.000">
+                <img src="https://images.pexels.com/photos/140831/pexels-photo-140831.jpeg?auto=compress&w=500" alt="Pastel Cumpleaños">
+                <div class="info">
+                    <h3>Cumpleaños Especial</h3>
+                    <p>Lluvia de colores, relleno de manjar y diseño festivo.</p>
+                    <span class="precio">$25.000</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Dona Glaseada Clásica" data-precio="$2.500">
+                <img src="https://images.pexels.com/photos/3338681/pexels-photo-3338681.jpeg?auto=compress&w=500" alt="Dona Glaseada">
+                <div class="info">
+                    <h3>Dona Glaseada Clásica</h3>
+                    <p>Masa artesanal con glaseado suave de azúcar.</p>
+                    <span class="precio">$2.500</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Dona Chocolate & Avellana" data-precio="$3.200">
+                <img src="https://images.pexels.com/photos/1191639/pexels-photo-1191639.jpeg?auto=compress&w=500" alt="Dona Chocolate">
+                <div class="info">
+                    <h3>Chocolate & Avellana</h3>
+                    <p>Cobertura de chocolate 70% y trozos de avellana.</p>
+                    <span class="precio">$3.200</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Dona Limón & Merengue" data-precio="$3.000">
+                <img src="https://images.pexels.com/photos/867452/pexels-photo-867452.jpeg?auto=compress&w=500" alt="Dona Limon">
+                <div class="info">
+                    <h3>Limón & Merengue</h3>
+                    <p>Relleno de crema de limón y merengue suizo tostado.</p>
+                    <span class="precio">$3.000</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+
+            <div class="producto-card" data-nombre="Dona Oreo Cream" data-precio="$3.200">
+                <img src="https://images.pexels.com/photos/3779937/pexels-photo-3779937.jpeg?auto=compress&w=500" alt="Dona Oreo">
+                <div class="info">
+                    <h3>Cookies & Cream</h3>
+                    <p>Crema blanca suave con trozos de galleta Oreo.</p>
+                    <span class="precio">$3.200</span>
+                    <button class="btn-pedir">Pedir por WhatsApp</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="contacto-info">
+                <h3>Visítanos</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Calle Falsa 123, Antofagasta, Chile</p>
+                <p><i class="fas fa-clock"></i> Lun-Vie: 09:00 - 20:00 | Sáb-Dom: 10:00 - 18:00</p>
+                <p><strong>Feriados Abierto</strong></p>
+            </div>
+            <div class="mapa">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.2285141974736!2d-70.3975!3d-23.645!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDM4JzQyLjAiUyA3MMKwMjMnNTEuMCJX!5e0!3m2!1ses!2scl!4v1617123456789!5m2!1ses!2scl" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+        <p class="firma">Design by Camacaro</p>
+    </footer>
+
+    <a id="btnWhatsapp" class="wsp-flotante" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
